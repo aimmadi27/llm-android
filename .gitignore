@@ -1,0 +1,30 @@
+# Model checkpoints and large files
+checkpoints/
+*.pt
+*.onnx
+*.safetensors
+
+# Training data (generated/downloaded)
+data/train.npy
+data/val.npy
+data/input.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# macOS
+.DS_Store
+
+# HuggingFace cache
+.cache/
+
+# Logs
+*.log
+*.txt
+!PLAN.md

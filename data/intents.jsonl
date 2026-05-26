@@ -1,0 +1,236 @@
+{"input": "set an alarm for 7am", "output": "{\"action\": \"SET_ALARM\", \"hour\": 7, \"minute\": 0, \"label\": \"alarm\"}"}
+{"input": "wake me up at 6:30", "output": "{\"action\": \"SET_ALARM\", \"hour\": 6, \"minute\": 30, \"label\": \"wake up\"}"}
+{"input": "set alarm for 8am", "output": "{\"action\": \"SET_ALARM\", \"hour\": 8, \"minute\": 0, \"label\": \"alarm\"}"}
+{"input": "alarm at 9:15", "output": "{\"action\": \"SET_ALARM\", \"hour\": 9, \"minute\": 15, \"label\": \"alarm\"}"}
+{"input": "remind me at 10am", "output": "{\"action\": \"SET_ALARM\", \"hour\": 10, \"minute\": 0, \"label\": \"reminder\"}"}
+{"input": "wake me at 5:45 in the morning", "output": "{\"action\": \"SET_ALARM\", \"hour\": 5, \"minute\": 45, \"label\": \"wake up\"}"}
+{"input": "set alarm for midnight", "output": "{\"action\": \"SET_ALARM\", \"hour\": 0, \"minute\": 0, \"label\": \"alarm\"}"}
+{"input": "morning alarm at 7:30", "output": "{\"action\": \"SET_ALARM\", \"hour\": 7, \"minute\": 30, \"label\": \"morning alarm\"}"}
+{"input": "set an alarm for noon", "output": "{\"action\": \"SET_ALARM\", \"hour\": 12, \"minute\": 0, \"label\": \"alarm\"}"}
+{"input": "alarm for 11pm", "output": "{\"action\": \"SET_ALARM\", \"hour\": 23, \"minute\": 0, \"label\": \"alarm\"}"}
+{"input": "wake me up at 4am", "output": "{\"action\": \"SET_ALARM\", \"hour\": 4, \"minute\": 0, \"label\": \"wake up\"}"}
+{"input": "set alarm at 6am tomorrow", "output": "{\"action\": \"SET_ALARM\", \"hour\": 6, \"minute\": 0, \"label\": \"alarm\"}"}
+{"input": "can you set an alarm for 7am", "output": "{\"action\": \"SET_ALARM\", \"hour\": 7, \"minute\": 0, \"label\": \"alarm\"}"}
+{"input": "please set an alarm for 6am", "output": "{\"action\": \"SET_ALARM\", \"hour\": 6, \"minute\": 0, \"label\": \"alarm\"}"}
+{"input": "I need an alarm at 7:30", "output": "{\"action\": \"SET_ALARM\", \"hour\": 7, \"minute\": 30, \"label\": \"alarm\"}"}
+{"input": "set a timer for 10 minutes", "output": "{\"action\": \"SET_TIMER\", \"seconds\": 600}"}
+{"input": "timer for 30 seconds", "output": "{\"action\": \"SET_TIMER\", \"seconds\": 30}"}
+{"input": "set a 5 minute timer", "output": "{\"action\": \"SET_TIMER\", \"seconds\": 300}"}
+{"input": "start a timer for 1 hour", "output": "{\"action\": \"SET_TIMER\", \"seconds\": 3600}"}
+{"input": "2 minute timer", "output": "{\"action\": \"SET_TIMER\", \"seconds\": 120}"}
+{"input": "set timer 45 seconds", "output": "{\"action\": \"SET_TIMER\", \"seconds\": 45}"}
+{"input": "countdown 20 minutes", "output": "{\"action\": \"SET_TIMER\", \"seconds\": 1200}"}
+{"input": "timer 15 minutes", "output": "{\"action\": \"SET_TIMER\", \"seconds\": 900}"}
+{"input": "set a cooking timer for 25 minutes", "output": "{\"action\": \"SET_TIMER\", \"seconds\": 1500}"}
+{"input": "start a 90 second timer", "output": "{\"action\": \"SET_TIMER\", \"seconds\": 90}"}
+{"input": "3 hour timer", "output": "{\"action\": \"SET_TIMER\", \"seconds\": 10800}"}
+{"input": "set a timer for half an hour", "output": "{\"action\": \"SET_TIMER\", \"seconds\": 1800}"}
+{"input": "remind me in 10 minutes", "output": "{\"action\": \"SET_TIMER\", \"seconds\": 600}"}
+{"input": "can you set a timer for 5 minutes", "output": "{\"action\": \"SET_TIMER\", \"seconds\": 300}"}
+{"input": "please start a 2 minute timer", "output": "{\"action\": \"SET_TIMER\", \"seconds\": 120}"}
+{"input": "text mom I'm on my way", "output": "{\"action\": \"SEND_SMS\", \"contact\": \"Mom\", \"message\": \"I'm on my way\"}"}
+{"input": "send a message to John saying be there in 5", "output": "{\"action\": \"SEND_SMS\", \"contact\": \"John\", \"message\": \"be there in 5\"}"}
+{"input": "text Sarah happy birthday", "output": "{\"action\": \"SEND_SMS\", \"contact\": \"Sarah\", \"message\": \"happy birthday\"}"}
+{"input": "message dad I'll be late", "output": "{\"action\": \"SEND_SMS\", \"contact\": \"Dad\", \"message\": \"I'll be late\"}"}
+{"input": "send sms to Alex saying running late", "output": "{\"action\": \"SEND_SMS\", \"contact\": \"Alex\", \"message\": \"running late\"}"}
+{"input": "text Mike the meeting is cancelled", "output": "{\"action\": \"SEND_SMS\", \"contact\": \"Mike\", \"message\": \"the meeting is cancelled\"}"}
+{"input": "message Lisa are you free tonight", "output": "{\"action\": \"SEND_SMS\", \"contact\": \"Lisa\", \"message\": \"are you free tonight\"}"}
+{"input": "send a text to Tom saying good morning", "output": "{\"action\": \"SEND_SMS\", \"contact\": \"Tom\", \"message\": \"good morning\"}"}
+{"input": "text Emma I'll call you back", "output": "{\"action\": \"SEND_SMS\", \"contact\": \"Emma\", \"message\": \"I'll call you back\"}"}
+{"input": "can you text mom I'm on my way", "output": "{\"action\": \"SEND_SMS\", \"contact\": \"Mom\", \"message\": \"I'm on my way\"}"}
+{"input": "please text Sarah happy birthday", "output": "{\"action\": \"SEND_SMS\", \"contact\": \"Sarah\", \"message\": \"happy birthday\"}"}
+{"input": "can you send a message to Mike saying meeting cancelled", "output": "{\"action\": \"SEND_SMS\", \"contact\": \"Mike\", \"message\": \"meeting cancelled\"}"}
+{"input": "email boss the report is done", "output": "{\"action\": \"SEND_EMAIL\", \"contact\": \"boss\", \"message\": \"the report is done\"}"}
+{"input": "send an email to manager saying I'll be out tomorrow", "output": "{\"action\": \"SEND_EMAIL\", \"contact\": \"manager\", \"message\": \"I'll be out tomorrow\"}"}
+{"input": "email team meeting at 3pm", "output": "{\"action\": \"SEND_EMAIL\", \"contact\": \"team\", \"message\": \"meeting at 3pm\"}"}
+{"input": "send email to client proposal is ready", "output": "{\"action\": \"SEND_EMAIL\", \"contact\": \"client\", \"message\": \"proposal is ready\"}"}
+{"input": "email dad happy fathers day", "output": "{\"action\": \"SEND_EMAIL\", \"contact\": \"dad\", \"message\": \"happy fathers day\"}"}
+{"input": "send mail to professor assignment submitted", "output": "{\"action\": \"SEND_EMAIL\", \"contact\": \"professor\", \"message\": \"assignment submitted\"}"}
+{"input": "can you email boss the report is done", "output": "{\"action\": \"SEND_EMAIL\", \"contact\": \"boss\", \"message\": \"the report is done\"}"}
+{"input": "please email the team meeting is at 3pm", "output": "{\"action\": \"SEND_EMAIL\", \"contact\": \"team\", \"message\": \"meeting is at 3pm\"}"}
+{"input": "open YouTube", "output": "{\"action\": \"OPEN_APP\", \"app\": \"YouTube\"}"}
+{"input": "launch Spotify", "output": "{\"action\": \"OPEN_APP\", \"app\": \"Spotify\"}"}
+{"input": "open camera", "output": "{\"action\": \"OPEN_APP\", \"app\": \"Camera\"}"}
+{"input": "open Google Maps", "output": "{\"action\": \"OPEN_APP\", \"app\": \"Google Maps\"}"}
+{"input": "launch Netflix", "output": "{\"action\": \"OPEN_APP\", \"app\": \"Netflix\"}"}
+{"input": "open Instagram", "output": "{\"action\": \"OPEN_APP\", \"app\": \"Instagram\"}"}
+{"input": "start WhatsApp", "output": "{\"action\": \"OPEN_APP\", \"app\": \"WhatsApp\"}"}
+{"input": "open Gmail", "output": "{\"action\": \"OPEN_APP\", \"app\": \"Gmail\"}"}
+{"input": "launch Twitter", "output": "{\"action\": \"OPEN_APP\", \"app\": \"Twitter\"}"}
+{"input": "open calculator", "output": "{\"action\": \"OPEN_APP\", \"app\": \"Calculator\"}"}
+{"input": "open settings", "output": "{\"action\": \"OPEN_APP\", \"app\": \"Settings\"}"}
+{"input": "launch Google Chrome", "output": "{\"action\": \"OPEN_APP\", \"app\": \"Chrome\"}"}
+{"input": "open Uber", "output": "{\"action\": \"OPEN_APP\", \"app\": \"Uber\"}"}
+{"input": "open TikTok", "output": "{\"action\": \"OPEN_APP\", \"app\": \"TikTok\"}"}
+{"input": "can you open YouTube", "output": "{\"action\": \"OPEN_APP\", \"app\": \"YouTube\"}"}
+{"input": "can you open Instagram", "output": "{\"action\": \"OPEN_APP\", \"app\": \"Instagram\"}"}
+{"input": "can you open Spotify", "output": "{\"action\": \"OPEN_APP\", \"app\": \"Spotify\"}"}
+{"input": "can you launch Netflix", "output": "{\"action\": \"OPEN_APP\", \"app\": \"Netflix\"}"}
+{"input": "can you open Google Maps", "output": "{\"action\": \"OPEN_APP\", \"app\": \"Google Maps\"}"}
+{"input": "can you open WhatsApp", "output": "{\"action\": \"OPEN_APP\", \"app\": \"WhatsApp\"}"}
+{"input": "please open YouTube", "output": "{\"action\": \"OPEN_APP\", \"app\": \"YouTube\"}"}
+{"input": "please open Instagram", "output": "{\"action\": \"OPEN_APP\", \"app\": \"Instagram\"}"}
+{"input": "pull up YouTube", "output": "{\"action\": \"OPEN_APP\", \"app\": \"YouTube\"}"}
+{"input": "pull up Instagram", "output": "{\"action\": \"OPEN_APP\", \"app\": \"Instagram\"}"}
+{"input": "pull up Spotify", "output": "{\"action\": \"OPEN_APP\", \"app\": \"Spotify\"}"}
+{"input": "pull up Netflix", "output": "{\"action\": \"OPEN_APP\", \"app\": \"Netflix\"}"}
+{"input": "bring up YouTube", "output": "{\"action\": \"OPEN_APP\", \"app\": \"YouTube\"}"}
+{"input": "bring up Instagram", "output": "{\"action\": \"OPEN_APP\", \"app\": \"Instagram\"}"}
+{"input": "go to YouTube", "output": "{\"action\": \"OPEN_APP\", \"app\": \"YouTube\"}"}
+{"input": "go to Instagram", "output": "{\"action\": \"OPEN_APP\", \"app\": \"Instagram\"}"}
+{"input": "I want to open YouTube", "output": "{\"action\": \"OPEN_APP\", \"app\": \"YouTube\"}"}
+{"input": "call mom", "output": "{\"action\": \"MAKE_CALL\", \"contact\": \"Mom\"}"}
+{"input": "call dad", "output": "{\"action\": \"MAKE_CALL\", \"contact\": \"Dad\"}"}
+{"input": "call John", "output": "{\"action\": \"MAKE_CALL\", \"contact\": \"John\"}"}
+{"input": "call Sarah", "output": "{\"action\": \"MAKE_CALL\", \"contact\": \"Sarah\"}"}
+{"input": "dial mom", "output": "{\"action\": \"MAKE_CALL\", \"contact\": \"Mom\"}"}
+{"input": "dial 911", "output": "{\"action\": \"MAKE_CALL\", \"contact\": \"911\"}"}
+{"input": "ring dad", "output": "{\"action\": \"MAKE_CALL\", \"contact\": \"Dad\"}"}
+{"input": "phone John", "output": "{\"action\": \"MAKE_CALL\", \"contact\": \"John\"}"}
+{"input": "give mom a call", "output": "{\"action\": \"MAKE_CALL\", \"contact\": \"Mom\"}"}
+{"input": "can you call mom", "output": "{\"action\": \"MAKE_CALL\", \"contact\": \"Mom\"}"}
+{"input": "can you call John", "output": "{\"action\": \"MAKE_CALL\", \"contact\": \"John\"}"}
+{"input": "please call dad", "output": "{\"action\": \"MAKE_CALL\", \"contact\": \"Dad\"}"}
+{"input": "call my boss", "output": "{\"action\": \"MAKE_CALL\", \"contact\": \"Boss\"}"}
+{"input": "call my wife", "output": "{\"action\": \"MAKE_CALL\", \"contact\": \"Wife\"}"}
+{"input": "call my friend Alex", "output": "{\"action\": \"MAKE_CALL\", \"contact\": \"Alex\"}"}
+{"input": "make a call to Sarah", "output": "{\"action\": \"MAKE_CALL\", \"contact\": \"Sarah\"}"}
+{"input": "search for best pizza near me", "output": "{\"action\": \"SEARCH_WEB\", \"query\": \"best pizza near me\"}"}
+{"input": "search the web for iPhone 16 review", "output": "{\"action\": \"SEARCH_WEB\", \"query\": \"iPhone 16 review\"}"}
+{"input": "google how to tie a tie", "output": "{\"action\": \"SEARCH_WEB\", \"query\": \"how to tie a tie\"}"}
+{"input": "look up symptoms of flu", "output": "{\"action\": \"SEARCH_WEB\", \"query\": \"symptoms of flu\"}"}
+{"input": "search Python tutorials", "output": "{\"action\": \"SEARCH_WEB\", \"query\": \"Python tutorials\"}"}
+{"input": "find flights to New York", "output": "{\"action\": \"SEARCH_WEB\", \"query\": \"flights to New York\"}"}
+{"input": "search for weather tomorrow", "output": "{\"action\": \"SEARCH_WEB\", \"query\": \"weather tomorrow\"}"}
+{"input": "look up the score of the Lakers game", "output": "{\"action\": \"SEARCH_WEB\", \"query\": \"Lakers game score\"}"}
+{"input": "can you search for best restaurants nearby", "output": "{\"action\": \"SEARCH_WEB\", \"query\": \"best restaurants nearby\"}"}
+{"input": "please google how to make sushi", "output": "{\"action\": \"SEARCH_WEB\", \"query\": \"how to make sushi\"}"}
+{"input": "search for latest news", "output": "{\"action\": \"SEARCH_WEB\", \"query\": \"latest news\"}"}
+{"input": "look up Bitcoin price", "output": "{\"action\": \"SEARCH_WEB\", \"query\": \"Bitcoin price\"}"}
+{"input": "find the nearest hospital", "output": "{\"action\": \"SEARCH_WEB\", \"query\": \"nearest hospital\"}"}
+{"input": "search YouTube for cooking videos", "output": "{\"action\": \"SEARCH_WEB\", \"query\": \"cooking videos YouTube\"}"}
+{"input": "google the capital of Japan", "output": "{\"action\": \"SEARCH_WEB\", \"query\": \"capital of Japan\"}"}
+{"input": "get directions to the airport", "output": "{\"action\": \"GET_DIRECTIONS\", \"destination\": \"airport\"}"}
+{"input": "navigate to Central Park", "output": "{\"action\": \"GET_DIRECTIONS\", \"destination\": \"Central Park\"}"}
+{"input": "take me to the nearest Starbucks", "output": "{\"action\": \"GET_DIRECTIONS\", \"destination\": \"nearest Starbucks\"}"}
+{"input": "directions to Times Square", "output": "{\"action\": \"GET_DIRECTIONS\", \"destination\": \"Times Square\"}"}
+{"input": "how do I get to the hospital", "output": "{\"action\": \"GET_DIRECTIONS\", \"destination\": \"hospital\"}"}
+{"input": "navigate to home", "output": "{\"action\": \"GET_DIRECTIONS\", \"destination\": \"home\"}"}
+{"input": "take me home", "output": "{\"action\": \"GET_DIRECTIONS\", \"destination\": \"home\"}"}
+{"input": "directions to work", "output": "{\"action\": \"GET_DIRECTIONS\", \"destination\": \"work\"}"}
+{"input": "can you navigate to the airport", "output": "{\"action\": \"GET_DIRECTIONS\", \"destination\": \"airport\"}"}
+{"input": "please get directions to Central Park", "output": "{\"action\": \"GET_DIRECTIONS\", \"destination\": \"Central Park\"}"}
+{"input": "take me to McDonald's", "output": "{\"action\": \"GET_DIRECTIONS\", \"destination\": \"McDonald's\"}"}
+{"input": "navigate to the nearest gas station", "output": "{\"action\": \"GET_DIRECTIONS\", \"destination\": \"nearest gas station\"}"}
+{"input": "get directions to Times Square New York", "output": "{\"action\": \"GET_DIRECTIONS\", \"destination\": \"Times Square New York\"}"}
+{"input": "show me the way to the museum", "output": "{\"action\": \"GET_DIRECTIONS\", \"destination\": \"museum\"}"}
+{"input": "route to JFK airport", "output": "{\"action\": \"GET_DIRECTIONS\", \"destination\": \"JFK airport\"}"}
+{"input": "turn up the volume", "output": "{\"action\": \"SET_VOLUME\", \"direction\": \"up\"}"}
+{"input": "volume up", "output": "{\"action\": \"SET_VOLUME\", \"direction\": \"up\"}"}
+{"input": "increase volume", "output": "{\"action\": \"SET_VOLUME\", \"direction\": \"up\"}"}
+{"input": "turn down the volume", "output": "{\"action\": \"SET_VOLUME\", \"direction\": \"down\"}"}
+{"input": "volume down", "output": "{\"action\": \"SET_VOLUME\", \"direction\": \"down\"}"}
+{"input": "decrease volume", "output": "{\"action\": \"SET_VOLUME\", \"direction\": \"down\"}"}
+{"input": "lower the volume", "output": "{\"action\": \"SET_VOLUME\", \"direction\": \"down\"}"}
+{"input": "mute", "output": "{\"action\": \"SET_VOLUME\", \"direction\": \"mute\"}"}
+{"input": "mute the phone", "output": "{\"action\": \"SET_VOLUME\", \"direction\": \"mute\"}"}
+{"input": "unmute", "output": "{\"action\": \"SET_VOLUME\", \"direction\": \"unmute\"}"}
+{"input": "silence the phone", "output": "{\"action\": \"SET_VOLUME\", \"direction\": \"mute\"}"}
+{"input": "make it louder", "output": "{\"action\": \"SET_VOLUME\", \"direction\": \"up\"}"}
+{"input": "make it quieter", "output": "{\"action\": \"SET_VOLUME\", \"direction\": \"down\"}"}
+{"input": "can you turn up the volume", "output": "{\"action\": \"SET_VOLUME\", \"direction\": \"up\"}"}
+{"input": "please lower the volume", "output": "{\"action\": \"SET_VOLUME\", \"direction\": \"down\"}"}
+{"input": "turn on flashlight", "output": "{\"action\": \"TOGGLE_FLASHLIGHT\", \"state\": \"on\"}"}
+{"input": "flashlight on", "output": "{\"action\": \"TOGGLE_FLASHLIGHT\", \"state\": \"on\"}"}
+{"input": "turn on the torch", "output": "{\"action\": \"TOGGLE_FLASHLIGHT\", \"state\": \"on\"}"}
+{"input": "enable flashlight", "output": "{\"action\": \"TOGGLE_FLASHLIGHT\", \"state\": \"on\"}"}
+{"input": "turn off flashlight", "output": "{\"action\": \"TOGGLE_FLASHLIGHT\", \"state\": \"off\"}"}
+{"input": "flashlight off", "output": "{\"action\": \"TOGGLE_FLASHLIGHT\", \"state\": \"off\"}"}
+{"input": "turn off the torch", "output": "{\"action\": \"TOGGLE_FLASHLIGHT\", \"state\": \"off\"}"}
+{"input": "disable flashlight", "output": "{\"action\": \"TOGGLE_FLASHLIGHT\", \"state\": \"off\"}"}
+{"input": "switch on flashlight", "output": "{\"action\": \"TOGGLE_FLASHLIGHT\", \"state\": \"on\"}"}
+{"input": "switch off flashlight", "output": "{\"action\": \"TOGGLE_FLASHLIGHT\", \"state\": \"off\"}"}
+{"input": "can you turn on the flashlight", "output": "{\"action\": \"TOGGLE_FLASHLIGHT\", \"state\": \"on\"}"}
+{"input": "please turn off the flashlight", "output": "{\"action\": \"TOGGLE_FLASHLIGHT\", \"state\": \"off\"}"}
+{"input": "I need the flashlight", "output": "{\"action\": \"TOGGLE_FLASHLIGHT\", \"state\": \"on\"}"}
+{"input": "turn on torch", "output": "{\"action\": \"TOGGLE_FLASHLIGHT\", \"state\": \"on\"}"}
+{"input": "torch off", "output": "{\"action\": \"TOGGLE_FLASHLIGHT\", \"state\": \"off\"}"}
+{"input": "increase brightness", "output": "{\"action\": \"SET_BRIGHTNESS\", \"direction\": \"up\"}"}
+{"input": "brightness up", "output": "{\"action\": \"SET_BRIGHTNESS\", \"direction\": \"up\"}"}
+{"input": "make the screen brighter", "output": "{\"action\": \"SET_BRIGHTNESS\", \"direction\": \"up\"}"}
+{"input": "brighten the screen", "output": "{\"action\": \"SET_BRIGHTNESS\", \"direction\": \"up\"}"}
+{"input": "decrease brightness", "output": "{\"action\": \"SET_BRIGHTNESS\", \"direction\": \"down\"}"}
+{"input": "brightness down", "output": "{\"action\": \"SET_BRIGHTNESS\", \"direction\": \"down\"}"}
+{"input": "dim the screen", "output": "{\"action\": \"SET_BRIGHTNESS\", \"direction\": \"down\"}"}
+{"input": "make the screen dimmer", "output": "{\"action\": \"SET_BRIGHTNESS\", \"direction\": \"down\"}"}
+{"input": "lower the brightness", "output": "{\"action\": \"SET_BRIGHTNESS\", \"direction\": \"down\"}"}
+{"input": "turn up brightness", "output": "{\"action\": \"SET_BRIGHTNESS\", \"direction\": \"up\"}"}
+{"input": "turn down brightness", "output": "{\"action\": \"SET_BRIGHTNESS\", \"direction\": \"down\"}"}
+{"input": "can you increase the brightness", "output": "{\"action\": \"SET_BRIGHTNESS\", \"direction\": \"up\"}"}
+{"input": "please dim the screen", "output": "{\"action\": \"SET_BRIGHTNESS\", \"direction\": \"down\"}"}
+{"input": "screen is too bright", "output": "{\"action\": \"SET_BRIGHTNESS\", \"direction\": \"down\"}"}
+{"input": "screen is too dark", "output": "{\"action\": \"SET_BRIGHTNESS\", \"direction\": \"up\"}"}
+{"input": "turn on do not disturb", "output": "{\"action\": \"TOGGLE_DND\", \"state\": \"on\"}"}
+{"input": "enable do not disturb", "output": "{\"action\": \"TOGGLE_DND\", \"state\": \"on\"}"}
+{"input": "turn on DND", "output": "{\"action\": \"TOGGLE_DND\", \"state\": \"on\"}"}
+{"input": "silence notifications", "output": "{\"action\": \"TOGGLE_DND\", \"state\": \"on\"}"}
+{"input": "stop notifications", "output": "{\"action\": \"TOGGLE_DND\", \"state\": \"on\"}"}
+{"input": "I don't want to be disturbed", "output": "{\"action\": \"TOGGLE_DND\", \"state\": \"on\"}"}
+{"input": "turn off do not disturb", "output": "{\"action\": \"TOGGLE_DND\", \"state\": \"off\"}"}
+{"input": "disable do not disturb", "output": "{\"action\": \"TOGGLE_DND\", \"state\": \"off\"}"}
+{"input": "turn off DND", "output": "{\"action\": \"TOGGLE_DND\", \"state\": \"off\"}"}
+{"input": "enable notifications again", "output": "{\"action\": \"TOGGLE_DND\", \"state\": \"off\"}"}
+{"input": "can you turn on do not disturb", "output": "{\"action\": \"TOGGLE_DND\", \"state\": \"on\"}"}
+{"input": "please enable DND", "output": "{\"action\": \"TOGGLE_DND\", \"state\": \"on\"}"}
+{"input": "mute all notifications", "output": "{\"action\": \"TOGGLE_DND\", \"state\": \"on\"}"}
+{"input": "no notifications please", "output": "{\"action\": \"TOGGLE_DND\", \"state\": \"on\"}"}
+{"input": "unmute notifications", "output": "{\"action\": \"TOGGLE_DND\", \"state\": \"off\"}"}
+{"input": "remind me to take medicine at 8pm", "output": "{\"action\": \"SET_REMINDER\", \"message\": \"take medicine\", \"hour\": 20, \"minute\": 0}"}
+{"input": "remind me to call John at 3pm", "output": "{\"action\": \"SET_REMINDER\", \"message\": \"call John\", \"hour\": 15, \"minute\": 0}"}
+{"input": "set a reminder for the meeting at 2pm", "output": "{\"action\": \"SET_REMINDER\", \"message\": \"meeting\", \"hour\": 14, \"minute\": 0}"}
+{"input": "remind me to pick up groceries at 6pm", "output": "{\"action\": \"SET_REMINDER\", \"message\": \"pick up groceries\", \"hour\": 18, \"minute\": 0}"}
+{"input": "set a reminder to pay rent on the 1st", "output": "{\"action\": \"SET_REMINDER\", \"message\": \"pay rent\", \"hour\": 9, \"minute\": 0}"}
+{"input": "remind me to exercise at 7am", "output": "{\"action\": \"SET_REMINDER\", \"message\": \"exercise\", \"hour\": 7, \"minute\": 0}"}
+{"input": "remind me about the dentist appointment at 10am", "output": "{\"action\": \"SET_REMINDER\", \"message\": \"dentist appointment\", \"hour\": 10, \"minute\": 0}"}
+{"input": "set a reminder to drink water every hour", "output": "{\"action\": \"SET_REMINDER\", \"message\": \"drink water\", \"hour\": 9, \"minute\": 0}"}
+{"input": "remind me to call mom tonight", "output": "{\"action\": \"SET_REMINDER\", \"message\": \"call mom\", \"hour\": 20, \"minute\": 0}"}
+{"input": "can you remind me to submit the report at 5pm", "output": "{\"action\": \"SET_REMINDER\", \"message\": \"submit the report\", \"hour\": 17, \"minute\": 0}"}
+{"input": "please remind me to take my pills at 9am", "output": "{\"action\": \"SET_REMINDER\", \"message\": \"take pills\", \"hour\": 9, \"minute\": 0}"}
+{"input": "remind me to water the plants tomorrow morning", "output": "{\"action\": \"SET_REMINDER\", \"message\": \"water the plants\", \"hour\": 8, \"minute\": 0}"}
+{"input": "set a reminder for lunch at noon", "output": "{\"action\": \"SET_REMINDER\", \"message\": \"lunch\", \"hour\": 12, \"minute\": 0}"}
+{"input": "remind me to charge my phone tonight", "output": "{\"action\": \"SET_REMINDER\", \"message\": \"charge phone\", \"hour\": 22, \"minute\": 0}"}
+{"input": "remind me to send the invoice at 9am", "output": "{\"action\": \"SET_REMINDER\", \"message\": \"send the invoice\", \"hour\": 9, \"minute\": 0}"}
+{"input": "take a note buy milk and eggs", "output": "{\"action\": \"TAKE_NOTE\", \"text\": \"buy milk and eggs\"}"}
+{"input": "note that the password is abc123", "output": "{\"action\": \"TAKE_NOTE\", \"text\": \"the password is abc123\"}"}
+{"input": "make a note call dentist tomorrow", "output": "{\"action\": \"TAKE_NOTE\", \"text\": \"call dentist tomorrow\"}"}
+{"input": "write down meeting with John at 3pm", "output": "{\"action\": \"TAKE_NOTE\", \"text\": \"meeting with John at 3pm\"}"}
+{"input": "jot down the idea for the app", "output": "{\"action\": \"TAKE_NOTE\", \"text\": \"idea for the app\"}"}
+{"input": "note to self check email in the morning", "output": "{\"action\": \"TAKE_NOTE\", \"text\": \"check email in the morning\"}"}
+{"input": "save a note gym bag in the car", "output": "{\"action\": \"TAKE_NOTE\", \"text\": \"gym bag in the car\"}"}
+{"input": "take note pick up dry cleaning", "output": "{\"action\": \"TAKE_NOTE\", \"text\": \"pick up dry cleaning\"}"}
+{"input": "can you take a note the WiFi password is home1234", "output": "{\"action\": \"TAKE_NOTE\", \"text\": \"the WiFi password is home1234\"}"}
+{"input": "please write down call the plumber", "output": "{\"action\": \"TAKE_NOTE\", \"text\": \"call the plumber\"}"}
+{"input": "note buy a gift for Sarah's birthday", "output": "{\"action\": \"TAKE_NOTE\", \"text\": \"buy a gift for Sarah's birthday\"}"}
+{"input": "jot this down return the library books", "output": "{\"action\": \"TAKE_NOTE\", \"text\": \"return the library books\"}"}
+{"input": "make a note to research flights to Paris", "output": "{\"action\": \"TAKE_NOTE\", \"text\": \"research flights to Paris\"}"}
+{"input": "write this down bring laptop charger tomorrow", "output": "{\"action\": \"TAKE_NOTE\", \"text\": \"bring laptop charger tomorrow\"}"}
+{"input": "save note meeting agenda review budget approve design", "output": "{\"action\": \"TAKE_NOTE\", \"text\": \"meeting agenda review budget approve design\"}"}
+{"input": "what is the capital of France", "output": "{\"action\": \"REPLY\", \"text\": \"The capital of France is Paris.\"}"}
+{"input": "how do I cook pasta", "output": "{\"action\": \"REPLY\", \"text\": \"Boil salted water, add pasta, cook for 8-12 minutes.\"}"}
+{"input": "what is 2 + 2", "output": "{\"action\": \"REPLY\", \"text\": \"2 + 2 equals 4.\"}"}
+{"input": "tell me a joke", "output": "{\"action\": \"REPLY\", \"text\": \"Why don't scientists trust atoms? Because they make up everything!\"}"}
+{"input": "what time is it", "output": "{\"action\": \"REPLY\", \"text\": \"I don't have access to a clock, but you can check your status bar.\"}"}
+{"input": "what is the weather today", "output": "{\"action\": \"REPLY\", \"text\": \"I don't have internet access. Please check a weather app.\"}"}
+{"input": "how many days in a year", "output": "{\"action\": \"REPLY\", \"text\": \"There are 365 days in a year, or 366 in a leap year.\"}"}
+{"input": "what is the speed of light", "output": "{\"action\": \"REPLY\", \"text\": \"The speed of light is approximately 299,792,458 meters per second.\"}"}
+{"input": "what is the meaning of life", "output": "{\"action\": \"REPLY\", \"text\": \"That's a big question! Many say it's 42.\"}"}
+{"input": "translate hello to Spanish", "output": "{\"action\": \"REPLY\", \"text\": \"Hello in Spanish is Hola.\"}"}
+{"input": "what is machine learning", "output": "{\"action\": \"REPLY\", \"text\": \"Machine learning is a type of AI where models learn patterns from data.\"}"}
+{"input": "how do I lose weight", "output": "{\"action\": \"REPLY\", \"text\": \"A combination of balanced diet and regular exercise is key.\"}"}
+{"input": "hello", "output": "{\"action\": \"REPLY\", \"text\": \"Hello! How can I help you?\"}"}
+{"input": "hi there", "output": "{\"action\": \"REPLY\", \"text\": \"Hi! What can I do for you?\"}"}
+{"input": "thanks", "output": "{\"action\": \"REPLY\", \"text\": \"You're welcome!\"}"}
+{"input": "good morning", "output": "{\"action\": \"REPLY\", \"text\": \"Good morning! How can I assist you today?\"}"}
+{"input": "hey", "output": "{\"action\": \"REPLY\", \"text\": \"Hey! What can I do for you?\"}"}
+{"input": "what can you do", "output": "{\"action\": \"REPLY\", \"text\": \"I can call contacts, set alarms and timers, send texts and emails, open apps, search the web, get directions, control volume and brightness, toggle flashlight and DND, take notes, and set reminders.\"}"}
+{"input": "help", "output": "{\"action\": \"REPLY\", \"text\": \"Try: call mom, open YouTube, set alarm for 7am, text John I'm late, search for pizza, navigate to airport, flashlight on, take a note, or remind me to exercise.\"}"}
